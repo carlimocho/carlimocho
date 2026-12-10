@@ -1,7 +1,7 @@
 # I'm Carlos Pérez
 Hi! I'm Carlos, a 21 y.o. spaniard. Here's what I do:
 - **Computer Science** student at [UVigo](https://www.uvigo.gal/en). 3rd year.
-- Amateur musician, beginner producer.
+- Professional musician (I got paid once).
 - Cat lover.
 ## Some Programming Languages I used (at least once)
 - ☕ Java
