@@ -12,4 +12,4 @@ Hi! I'm Carlos, a 21 y.o. spaniard. Here's what I do:
 
 *I once tried assembly. Not ever again.*
 ## Projects I've worked on
-- **Meadow** (Discord bot) ([Development Temporarily Paused](https://discord.gg/zkPFURTEdB))
+- **Meadow** (Discord bot, Development Temporarily Paused)
