@@ -8,8 +8,7 @@ Hi! I'm Carlos, a 21 y.o. spaniard. Here's what I do:
 - ©️ C, C++, C#
 - 🌐 HTML, CSS, JS
 - 🐍 Python
-- 🦀 Rust (NOT AGAIN PLEASE)
 
-*I once tried assembly. Not ever again.*
+*I once tried assembly and Rust. Not ever again.*
 ## Projects I've worked on
-- **Meadow** (A Discord bot I'm building in Python)
+- **Meadow**, A Discord bot I'm building in Python
